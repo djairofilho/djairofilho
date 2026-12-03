@@ -1,6 +1,6 @@
 # Hi, I'm Djairo Dantas 👋
 
-**Full-stack & AI engineer · Computer Science at Insper**
+**AI engineer & full-stack developer · Computer Science at Insper · São Paulo (UTC−3) · remote-friendly**
 
 A teacher once told my class that programmers solve problems. That idea stuck.
 I build products and systems end to end, from backend architecture and AI
@@ -8,12 +8,19 @@ workflows to the interfaces people use, choosing tools to fit the job.
 
 [![GitHub followers](https://img.shields.io/github/followers/djairofilho?label=Followers&style=flat-square&logo=github)](https://github.com/djairofilho)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/djairodantas/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-1F2937?style=flat-square&logo=vercel&logoColor=white)](https://portfolio.djairodantas.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-1F2937?style=flat-square&logo=vercel&logoColor=white)](https://djairodantas.com)
 
 ## Selected work
 
 - **[MedAgenda](https://github.com/djairofilho/medagenda-poc-agent)**:
-  multi-agent proof of concept for clinic triage, information, and scheduling.
+  multi-agent proof of concept for clinic triage, information, and scheduling,
+  with LangGraph, FastAPI, Langfuse tracing, and evals.
+- **[Video Insight](https://github.com/djairofilho/video-insight)**: asynchronous
+  AI video processing (transcription, summaries, chapters) in a documented
+  microservices monorepo.
+- **[Parallel Execution Skill](https://github.com/djairofilho/parallel-execution-skill)**:
+  coordinates independent coding agents in isolated Git worktrees under a shared
+  concurrency limit.
 - **[Sider](https://github.com/djairofilho/sider)**: an in-memory database
   server in Rust with an incremental Redis-compatible core.
 - **[Periodic Table Battleship RL](https://github.com/djairofilho/periodic-table-battleship-rl)**:
