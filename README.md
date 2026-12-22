@@ -10,7 +10,21 @@ workflows to the interfaces people use, choosing tools to fit the job.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/djairodantas/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-1F2937?style=flat-square&logo=vercel&logoColor=white)](https://djairodantas.com)
 
-## 🚀 Products & SaaS
+## Engineering projects
+
+**[Sider](https://github.com/djairofilho/sider)** · Rust, RESP2, TCP<br>
+What happens between `SET` and `OK`? I built an in-memory database that speaks a subset of the Redis protocol, with transactions and an append-only log.
+
+**[MedAgenda](https://github.com/djairofilho/medagenda-poc-agent)** · LangGraph, FastAPI, PostgreSQL<br>
+Two patients ask for the same slot. The agents handle the conversation, and a database transaction protects the booking.
+
+**[Video Insight](https://github.com/djairofilho/video-insight)** · Spring Boot, Python, RabbitMQ<br>
+A video goes in. Chapters, a summary and a timestamped transcript come out. A transactional outbox and idempotent workers keep retries safe. [Open the app](https://video-insight.alyvera.pro/).
+
+**[Periodic Table Battleship RL](https://github.com/djairofilho/periodic-table-battleship-rl)** · Gymnasium, reinforcement learning<br>
+I turned a chemistry game into a benchmark. [Play a round](https://periodic-table-battleship.vercel.app/) or [watch trained agents play](https://djairofilho.github.io/periodic-table-battleship-rl/galeria/).
+
+## Products to try
 
 **[Umask](https://umask.pro/)**<br>
 You hear every word. I built an audio masking tool that fooled **all 20 leading speech-to-text systems I tested**.
@@ -18,14 +32,11 @@ You hear every word. I built an audio masking tool that fooled **all 20 leading 
 **[FreeScribe](https://chromewebstore.google.com/detail/freescribe/iflaikgfdkpflkhfdkodckklnmbakmml)**<br>
 Your meeting ends. Your transcript is ready. No bots joining your calls, no subscriptions, no data leaving your device by default.
 
-**[Video Insight](https://video-insight.alyvera.pro/)** · [Source code](https://github.com/djairofilho/video-insight)<br>
-Why rewatch an entire video to find one moment? Skim the AI summary, pick a chapter or click a line in the transcript to jump straight to it.
+<details>
+<summary>More products · 4 projects</summary>
 
 **[Alyvera Agenda](https://agenda.alyvera.pro/)**<br>
 Your salon closes. Your business keeps taking bookings. Clients book online and get automatic reminders on WhatsApp.
-
-<details>
-<summary><strong>More products</strong> · ThumbGen and Hub Meet</summary>
 
 **[ThumbGen](https://thumbgenerator.vercel.app/)**<br>
 Turn your next YouTube idea into an AI-generated thumbnail before you even hit record.
@@ -33,12 +44,19 @@ Turn your next YouTube idea into an AI-generated thumbnail before you even hit r
 **[Hub Meet](https://hub-meet-kappa.vercel.app/)**<br>
 What if working remotely still had hallway conversations? Preview a virtual office where meeting someone starts by walking up to them.
 
+**[Awesome LATAM VC](https://djairofilho.github.io/awesome-latam-vc/)**<br>
+Finding investors shouldn't be a full-time job. I automated the search for venture capital opportunities across Latin America.
+
 </details>
 
-## 🎮 Games & Experiments
+<details>
+<summary>Developer tools, games &amp; art · 5 projects</summary>
 
-**[Periodic Table Battleship](https://periodic-table-battleship.vercel.app/)**<br>
-I built a game to teach chemistry. Then I [taught AI to play it](https://github.com/djairofilho/periodic-table-battleship-rl). [Watch the agents in action](https://djairofilho.github.io/periodic-table-battleship-rl/galeria/).
+**[Parallel Execution Skill](https://github.com/djairofilho/parallel-execution-skill)**<br>
+Multiple AI coding agents. One codebase. Give each agent its own workspace and let them build in parallel.
+
+**[Learn Solidity](https://djairofilho.github.io/learn-solidity-remix/)**<br>
+From your first smart contract to your own token. Learn blockchain by actually building on it.
 
 **[Periodic Table Quiz](https://periodic-table-game.djairodantas.com/)**<br>
 118 elements. A handful of clues. How well do you really know the periodic table?
@@ -46,35 +64,13 @@ I built a game to teach chemistry. Then I [taught AI to play it](https://github.
 **[Fox Casino](https://www.youtube.com/watch?v=7J9SZ9HPxoU)** · [Source code](https://github.com/djairofilho/Fox-Casino-Jogo)<br>
 Play blackjack with your bare hands. We turned a webcam and computer vision into a game controller.
 
-<details>
-<summary><strong>🛠️ Engineering &amp; AI</strong> · Sider, MedAgenda and Parallel Execution Skill</summary>
-
-**[Sider](https://github.com/djairofilho/sider)**<br>
-What actually happens when you type `SET` in Redis? I built my own in-memory database in Rust to find out.
-
-**[MedAgenda](https://github.com/djairofilho/medagenda-poc-agent)**<br>
-Two patients. One available appointment. A multi-agent AI system designed to handle the race without double-booking.
-
-**[Parallel Execution Skill](https://github.com/djairofilho/parallel-execution-skill)**<br>
-Multiple AI coding agents. One codebase. Give each agent its own workspace and let them build in parallel.
-
-</details>
-
-<details>
-<summary><strong>🌎 More things I've built</strong> · Awesome LATAM VC, Oceano Arte and Learn Solidity</summary>
-
-**[Awesome LATAM VC](https://djairofilho.github.io/awesome-latam-vc/)**<br>
-Finding investors shouldn't be a full-time job. I automated the search for venture capital opportunities across Latin America.
-
 **[Oceano Arte](https://oceanoarte.djairodantas.com/)**<br>
 My dad creates oceans out of resin. I built him a gallery to turn his hobby into a business.
 
-**[Learn Solidity](https://djairofilho.github.io/learn-solidity-remix/)**<br>
-From your first smart contract to your own token. Learn blockchain by actually building on it.
-
 </details>
 
-## Tools I use
+<details>
+<summary>Tools I use</summary>
 
 Technologies and practices I've used across products, client projects,
 coursework, and experiments:
@@ -148,6 +144,8 @@ coursework, and experiments:
 
 ![Web3](https://img.shields.io/badge/Web3-F16822?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+</details>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg">
