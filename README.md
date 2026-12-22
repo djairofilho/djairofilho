@@ -1,79 +1,77 @@
 # Hi, I'm Djairo Dantas 👋
 
-**AI engineer & full-stack developer · Computer Science at Insper · São Paulo (UTC−3) · remote-friendly**
+**AI Engineer & Full-Stack Developer · Computer Science at Insper**
 
-A teacher once told my class that programmers solve problems. That idea stuck.
-I build products and systems end to end, from backend architecture and AI
-workflows to the interfaces people use, choosing tools to fit the job.
+I'm fascinated by how things work under the hood. I build AI agents, distributed systems, developer tools and occasionally games that turn into machine learning experiments.
+
+Currently exploring LLM infrastructure, reinforcement learning and systems programming.
 
 [![GitHub followers](https://img.shields.io/github/followers/djairofilho?label=Followers&style=flat-square&logo=github)](https://github.com/djairofilho)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/djairodantas/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-1F2937?style=flat-square&logo=vercel&logoColor=white)](https://djairodantas.com)
 
-## Engineering projects
+## 🛠️ Engineering Projects
 
-**[Sider](https://github.com/djairofilho/sider)** · Rust, RESP2, TCP<br>
-What happens between `SET` and `OK`? I built an in-memory database that speaks a subset of the Redis protocol, with transactions and an append-only log.
+**[MedAgenda](https://github.com/djairofilho/medagenda-poc-agent)**<br>
+Two patients. One available appointment. A multi-agent AI system designed to handle the race without double-booking.
 
-**[MedAgenda](https://github.com/djairofilho/medagenda-poc-agent)** · LangGraph, FastAPI, PostgreSQL<br>
-Two patients ask for the same slot. The agents handle the conversation, and a database transaction protects the booking.
+`Python` `LangGraph` `FastAPI` `PostgreSQL` `Langfuse` `AI Evals`
 
-**[Video Insight](https://github.com/djairofilho/video-insight)** · Spring Boot, Python, RabbitMQ<br>
-A video goes in. Chapters, a summary and a timestamped transcript come out. A transactional outbox and idempotent workers keep retries safe. [Open the app](https://video-insight.alyvera.pro/).
+**[Sider](https://github.com/djairofilho/sider)**<br>
+What actually happens when you type `SET` in Redis? I built my own in-memory database in Rust to find out.
 
-**[Periodic Table Battleship RL](https://github.com/djairofilho/periodic-table-battleship-rl)** · Gymnasium, reinforcement learning<br>
-I turned a chemistry game into a benchmark. [Play a round](https://periodic-table-battleship.vercel.app/) or [watch trained agents play](https://djairofilho.github.io/periodic-table-battleship-rl/galeria/).
+`Rust` `TCP` `RESP2` `Transactions` `AOF Persistence`
 
-## Products to try
+**[Video Insight](https://github.com/djairofilho/video-insight)** · [Open the app](https://video-insight.alyvera.pro/)<br>
+From raw video to timestamped transcripts, summaries and chapters through an asynchronous AI processing pipeline.
+
+`Java` `Spring Boot` `Python` `RabbitMQ` `Microservices` `AI`
+
+## 🧠 AI & Experiments
 
 **[Umask](https://umask.pro/)**<br>
 You hear every word. I built an audio masking tool that fooled **all 20 leading speech-to-text systems I tested**.
 
-**[FreeScribe](https://chromewebstore.google.com/detail/freescribe/iflaikgfdkpflkhfdkodckklnmbakmml)**<br>
-Your meeting ends. Your transcript is ready. No bots joining your calls, no subscriptions, no data leaving your device by default.
+`Audio Processing` `Speech Recognition` `AI Benchmarking`
+
+**[Periodic Table Battleship](https://periodic-table-battleship.vercel.app/)** · [Watch the agents play](https://djairofilho.github.io/periodic-table-battleship-rl/galeria/) · [Benchmark code](https://github.com/djairofilho/periodic-table-battleship-rl)<br>
+I built a game to teach chemistry. Then I taught AI to play it.
+
+`Python` `Reinforcement Learning` `Gymnasium` `DQN` `PPO`
+
+## 🚀 Products & SaaS
+
+- **[FreeScribe](https://chromewebstore.google.com/detail/freescribe/iflaikgfdkpflkhfdkodckklnmbakmml)** · Local meeting transcripts without a bot joining your call.<br>
+  `TypeScript` `Chrome Manifest V3` `HTML` `CSS`
+- **[Alyvera Agenda](https://agenda.alyvera.pro/)** · Your salon closes. Your business keeps taking bookings.<br>
+  `Next.js` `TypeScript` `Supabase` `PostgreSQL`
+- **[ThumbGen](https://thumbgenerator.vercel.app/)** · Create a YouTube thumbnail before you even hit record.<br>
+  `React` `Vite` `FastAPI` `Docker`
+- **[Hub Meet](https://hub-meet-kappa.vercel.app/)** · Preview a virtual office built for hallway conversations.<br>
+  `React` `TypeScript` `Vite` `GSAP`
+
+## 🎮 Games & Side Projects
+
+- **[Periodic Table Quiz](https://periodic-table-game.djairodantas.com/)** · 118 elements. A handful of clues. How well do you know the periodic table?<br>
+  `React` `JavaScript` `CSS`
+- **[Fox Casino](https://www.youtube.com/watch?v=7J9SZ9HPxoU)** · We turned a webcam into a blackjack controller. [Source code](https://github.com/djairofilho/Fox-Casino-Jogo)<br>
+  `Python` `Pygame` `MediaPipe` `OpenCV`
+- **[Oceano Arte](https://oceanoarte.djairodantas.com/)** · My dad creates oceans out of resin. I built him a gallery to turn his hobby into a business.<br>
+  `React` `TypeScript` `Tailwind CSS` `Vite`
+- **[Awesome LATAM VC](https://djairofilho.github.io/awesome-latam-vc/)** · I automated the search for venture capital opportunities across Latin America.<br>
+  `Python` `Web Scraping` `Astro` `TypeScript`
 
 <details>
-<summary>More products · 4 projects</summary>
+<summary><strong>Developer tools &amp; learning</strong> · Parallel Execution Skill and Learn Solidity</summary>
 
-**[Alyvera Agenda](https://agenda.alyvera.pro/)**<br>
-Your salon closes. Your business keeps taking bookings. Clients book online and get automatic reminders on WhatsApp.
-
-**[ThumbGen](https://thumbgenerator.vercel.app/)**<br>
-Turn your next YouTube idea into an AI-generated thumbnail before you even hit record.
-
-**[Hub Meet](https://hub-meet-kappa.vercel.app/)**<br>
-What if working remotely still had hallway conversations? Preview a virtual office where meeting someone starts by walking up to them.
-
-**[Awesome LATAM VC](https://djairofilho.github.io/awesome-latam-vc/)**<br>
-Finding investors shouldn't be a full-time job. I automated the search for venture capital opportunities across Latin America.
+- **[Parallel Execution Skill](https://github.com/djairofilho/parallel-execution-skill)** · Give each coding agent its own workspace and let them build in parallel.<br>
+  `Git Worktrees` `Rust` `Coding Agents`
+- **[Learn Solidity](https://djairofilho.github.io/learn-solidity-remix/)** · Go from your first smart contract to your own token, right in the browser.<br>
+  `Solidity` `Remix IDE` `ERC-20` `ERC-721`
 
 </details>
 
-<details>
-<summary>Developer tools, games &amp; art · 5 projects</summary>
-
-**[Parallel Execution Skill](https://github.com/djairofilho/parallel-execution-skill)**<br>
-Multiple AI coding agents. One codebase. Give each agent its own workspace and let them build in parallel.
-
-**[Learn Solidity](https://djairofilho.github.io/learn-solidity-remix/)**<br>
-From your first smart contract to your own token. Learn blockchain by actually building on it.
-
-**[Periodic Table Quiz](https://periodic-table-game.djairodantas.com/)**<br>
-118 elements. A handful of clues. How well do you really know the periodic table?
-
-**[Fox Casino](https://www.youtube.com/watch?v=7J9SZ9HPxoU)** · [Source code](https://github.com/djairofilho/Fox-Casino-Jogo)<br>
-Play blackjack with your bare hands. We turned a webcam and computer vision into a game controller.
-
-**[Oceano Arte](https://oceanoarte.djairodantas.com/)**<br>
-My dad creates oceans out of resin. I built him a gallery to turn his hobby into a business.
-
-</details>
-
-<details>
-<summary>Tools I use</summary>
-
-Technologies and practices I've used across products, client projects,
-coursework, and experiments:
+## ⚡ Tech Stack
 
 **Languages**
 
@@ -144,8 +142,6 @@ coursework, and experiments:
 
 ![Web3](https://img.shields.io/badge/Web3-F16822?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-</details>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg">
