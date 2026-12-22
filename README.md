@@ -10,22 +10,69 @@ workflows to the interfaces people use, choosing tools to fit the job.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/djairodantas/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-1F2937?style=flat-square&logo=vercel&logoColor=white)](https://djairodantas.com)
 
-## Selected work
+## 🚀 Products & SaaS
 
-- **[MedAgenda](https://github.com/djairofilho/medagenda-poc-agent)**:
-  multi-agent proof of concept for clinic triage, information, and scheduling,
-  with LangGraph, FastAPI, Langfuse tracing, and evals.
-- **[Video Insight](https://github.com/djairofilho/video-insight)**: asynchronous
-  AI video processing (transcription, summaries, chapters) in a documented
-  microservices monorepo.
-- **[Parallel Execution Skill](https://github.com/djairofilho/parallel-execution-skill)**:
-  coordinates independent coding agents in isolated Git worktrees under a shared
-  concurrency limit.
-- **[Sider](https://github.com/djairofilho/sider)**: an in-memory database
-  server in Rust with an incremental Redis-compatible core.
-- **[Periodic Table Battleship RL](https://github.com/djairofilho/periodic-table-battleship-rl)**:
-  a Gymnasium environment and reinforcement learning benchmark built around
-  Battleship on the periodic table.
+**[Umask](https://umask.pro/)**<br>
+You hear every word. I built an audio masking tool that fooled **all 20 leading speech-to-text systems I tested**.
+
+**[FreeScribe](https://chromewebstore.google.com/detail/freescribe/iflaikgfdkpflkhfdkodckklnmbakmml)**<br>
+Your meeting ends. Your transcript is ready. No bots joining your calls, no subscriptions, no data leaving your device by default.
+
+**[Video Insight](https://video-insight.alyvera.pro/)** · [Source code](https://github.com/djairofilho/video-insight)<br>
+Why rewatch an entire video to find one moment? Skim the AI summary, pick a chapter or click a line in the transcript to jump straight to it.
+
+**[Alyvera Agenda](https://agenda.alyvera.pro/)**<br>
+Your salon closes. Your business keeps taking bookings. Clients book online and get automatic reminders on WhatsApp.
+
+<details>
+<summary><strong>More products</strong> · ThumbGen and Hub Meet</summary>
+
+**[ThumbGen](https://thumbgenerator.vercel.app/)**<br>
+Turn your next YouTube idea into an AI-generated thumbnail before you even hit record.
+
+**[Hub Meet](https://hub-meet-kappa.vercel.app/)**<br>
+What if working remotely still had hallway conversations? Preview a virtual office where meeting someone starts by walking up to them.
+
+</details>
+
+## 🎮 Games & Experiments
+
+**[Periodic Table Battleship](https://periodic-table-battleship.vercel.app/)**<br>
+I built a game to teach chemistry. Then I [taught AI to play it](https://github.com/djairofilho/periodic-table-battleship-rl). [Watch the agents in action](https://djairofilho.github.io/periodic-table-battleship-rl/galeria/).
+
+**[Periodic Table Quiz](https://periodic-table-game.djairodantas.com/)**<br>
+118 elements. A handful of clues. How well do you really know the periodic table?
+
+**[Fox Casino](https://www.youtube.com/watch?v=7J9SZ9HPxoU)** · [Source code](https://github.com/djairofilho/Fox-Casino-Jogo)<br>
+Play blackjack with your bare hands. We turned a webcam and computer vision into a game controller.
+
+<details>
+<summary><strong>🛠️ Engineering &amp; AI</strong> · Sider, MedAgenda and Parallel Execution Skill</summary>
+
+**[Sider](https://github.com/djairofilho/sider)**<br>
+What actually happens when you type `SET` in Redis? I built my own in-memory database in Rust to find out.
+
+**[MedAgenda](https://github.com/djairofilho/medagenda-poc-agent)**<br>
+Two patients. One available appointment. A multi-agent AI system designed to handle the race without double-booking.
+
+**[Parallel Execution Skill](https://github.com/djairofilho/parallel-execution-skill)**<br>
+Multiple AI coding agents. One codebase. Give each agent its own workspace and let them build in parallel.
+
+</details>
+
+<details>
+<summary><strong>🌎 More things I've built</strong> · Awesome LATAM VC, Oceano Arte and Learn Solidity</summary>
+
+**[Awesome LATAM VC](https://djairofilho.github.io/awesome-latam-vc/)**<br>
+Finding investors shouldn't be a full-time job. I automated the search for venture capital opportunities across Latin America.
+
+**[Oceano Arte](https://oceanoarte.djairodantas.com/)**<br>
+My dad creates oceans out of resin. I built him a gallery to turn his hobby into a business.
+
+**[Learn Solidity](https://djairofilho.github.io/learn-solidity-remix/)**<br>
+From your first smart contract to your own token. Learn blockchain by actually building on it.
+
+</details>
 
 ## Tools I use
 
